@@ -1,7 +1,5 @@
 # RouteMaster Pro 🚀
 
-![RouteMaster Pro Banner](https://via.placeholder.com/1200x400/4f46e5/ffffff?text=RouteMaster+Pro+-+Advanced+React+Routing)
-
 RouteMaster Pro is a sophisticated, production-ready React application built to demonstrate mastery over client-side routing, layout architecture, and modern UX principles. It serves as an internship capstone project, showcasing deep integration of **React Router DOM v6+**, Context API, and Tailwind CSS.
 
 ## 🌟 Key Features
